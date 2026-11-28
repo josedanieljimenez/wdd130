@@ -6,7 +6,7 @@
 
 :root {
     --primary-color: rgb(113, 137, 243);
-    --secondary-color: blue;
+    --secondary-color: black;
     --accent1-color: #2a3034f3;
     --accent2-color: white;
     --heading-font: "Times New Roman", "Georgia", serif;
@@ -14,13 +14,17 @@
 }
 
 header {
+    display: grid;
     background-color: var(--accent2-color);
     color: var(--secondary-color);
+    align-items: center;
+    grid-template-columns: 1fr 2fr;
 }
 
 body {
     font-family: var(--body-font);
     color: var(--accent1-color);
+    background-color: var(--accent2-color);
 }
 
 header,
@@ -30,32 +34,27 @@ footer {
     margin: 0 auto;
 }
 
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav li {
+    flex: 1;
+}
+
+header nav a {
+    display: block;
+    padding: 0.5rem;
+    text-align: center;
+    text-decoration: none;
+    color: var(--secondary-color);
+    border: 1px solid var(--secondary-color);
+}
+
 h1,
 h2 {
     font-family: var(--heading-font);
-    color: var(--primary-color);
-}
-
-nav,
-p,
-section,
-article {
-    margin: 16px;
-    padding: 8px;
-}
-
-.socialmedia a {
-    text-decoration: none;
-}
-
-.hero {
-    position: relative;
-}
-
-.hero img {
-    display: block;
-    width: 100%;
-    height: auto;
 }
 
 h1 {
@@ -69,11 +68,21 @@ h1 {
     color: white;
 }
 
-h2 {
-    background-color: var(--accent1-color);
-    color: white;
-    text-align: center;
-    padding: 16px;
+p,
+section,
+article {
+    margin: 16px;
+    padding: 8px;
+}
+
+.hero {
+    position: relative;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 .hero article {
@@ -86,8 +95,69 @@ h2 {
     opacity: 0.7;
 }
 
+article p {
+    background-color: var(--accent1-color);
+}
+
 .hero article img {
     float: right;
     width: 125px;
     margin: 0px;
+}
+
+.history {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 1rem;
+}
+
+.history h2 {
+    grid-column: 1/4;
+    text-align: center;
+}
+
+h2 {
+    color: var(--accent1-color);
+}
+
+.history img {
+    width: 100%;
+    height: auto;
+}
+
+.socialmedia a {
+    text-decoration: none;
+}
+
+.pictures {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 3rem;
+    text-align: center;
+}
+
+.pictures h2 {
+    grid-column: 1/-1;
+}
+
+.pictures img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+footer {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr auto;
+}
+
+footer p {
+    text-align: center;
+}
+
+.socialmedi {
+    display: flex;
+    gap: 0.5 rem;
+    justify-self: end;
 }
