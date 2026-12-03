@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Poll</title>
+    <link rel="stykesheet" href="styles/poll-form.css" <title>Poll</title>
 </head>
 
 <body>
@@ -15,10 +15,12 @@
         <form>
             <fieldset>
                 <legend>Contact Information</legend>
-                <label for="fullname">Full Name:</label>
-                <input type="text" id="fullname" name="fullname" required>
-                <label for="useremail">Email:</label>
-                <input type="email" id="useremail" name="useremail" required>
+                <div class="for-item label-narrow">
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                    <label for="useremail">Email:</label>
+                    <input type="email" id="useremail" name="useremail" required>
+                </div>
             </fieldset>
             <fieldset>
                 <legend>Questions</legend>
