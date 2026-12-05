@@ -161,6 +161,11 @@ footer p {
     justify-self: end;
 }
 
+.contact-info {
+    text-align: center;
+    margin: 2rem auto;
+}
+
 .map {
     text-align: center;
     margin: 2rem auto;
@@ -204,7 +209,7 @@ footer p {
 .contact-form button {
     padding: 10px;
     background-color: var(--primary-color);
-    color: white;
+    color: var(--accent2-color);
     border: none;
     cursor: pointer;
     font-family: var(--heading-font);
